@@ -1,22 +1,5 @@
 [
   {
-    "id": "g-krmntrj1onupovrdn7cjktap2g",
-    "nazev": "9.10. volby zkrácená výuka",
-    "ikona": "📌",
-    "kdo": [
-      "rodina"
-    ],
-    "typ": "google",
-    "celodenni": false,
-    "upominky": [
-      1
-    ],
-    "od": "2026-10-09",
-    "cas": "08:00",
-    "casDo": "09:00",
-    "popis": "9.10. volby zkrácená výuka"
-  },
-  {
     "id": "g-52agmh1j5tlii19g0noqp6k7r4",
     "nazev": "13.10. sběr žaludů a kaštanů škola",
     "ikona": "📌",
